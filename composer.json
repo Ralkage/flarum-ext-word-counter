@@ -1,0 +1,36 @@
+{
+    "name": "ralkage/flarum-ext-word-counter",
+    "description": "Displays a live word and character count in the post composer.",
+    "type": "flarum-extension",
+    "keywords": [
+        "composer",
+        "word-count",
+        "character-count",
+        "editor"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ralkage",
+            "email": "me@ralkage.com",
+            "homepage": "https://ralkage.com"
+        }
+    ],
+    "homepage": "https://ralkage.com",
+    "require": {
+        "flarum/core": "^1.8"
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Word Counter",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-spell-check",
+                "backgroundColor": "#3498db",
+                "color": "#fff"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
