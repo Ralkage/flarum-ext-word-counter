@@ -10,7 +10,7 @@ Displays a live word and character count in the post composer for [Flarum](https
 
 ## Requirements
 
-- Flarum `^1.8`
+- Flarum `^2.0`
 
 ## Links
 
